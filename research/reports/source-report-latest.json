@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-26T06:12:06.621057+00:00",
+  "generatedAt": "2026-11-02T07:40:40.489168+00:00",
   "checked": [
     "ircc-iec",
     "cra-income-tax",
@@ -25,7 +25,7 @@
       "name": "Government of Alberta \u2014 Minimum wage",
       "criticality": "critical",
       "oldHash": "755cf3b83d06088e2df78692bb2774fd2eb9c190991562a4bb667ea5d9bec46c",
-      "newHash": "0ad89d060766cbcdd8838c789e6bda42eab2b80c622f9d22ac6850142cef4c38",
+      "newHash": "72fc1ce464450db42d99aa60d98c0a0948d684ac2778001705954e034c728e74",
       "previousSnapshot": "/home/runner/work/canada-working-holiday-budget/canada-working-holiday-budget/research/snapshots/ab-wage.previous.txt"
     },
     {
@@ -33,7 +33,7 @@
       "name": "Bank of Canada \u2014 Exchange rates",
       "criticality": "high",
       "oldHash": "c710e2b181cc5e3685f446e92c429a7e8cce1a3b22e28bb93b537d7f2f36d26a",
-      "newHash": "cb67f056b3f911849d2b401654fd81364e9c587ccea7377cf2288317815339bc",
+      "newHash": "e29e31b1bdac275e46b097d5f60bb3e26bca9bfc476cb39dcd4d2490a2b7e8f5",
       "previousSnapshot": "/home/runner/work/canada-working-holiday-budget/canada-working-holiday-budget/research/snapshots/bank-canada-fx.previous.txt"
     },
     {
@@ -49,7 +49,7 @@
       "name": "Calgary Transit \u2014 Fares",
       "criticality": "medium",
       "oldHash": "557116b8c82818b2478f57a303009bb5c7e70b2c7e48e684ea1ceb352d251d63",
-      "newHash": "18ffa0f566483430e7257a9386079c02d285a7b533765aa2d7da7f972c964a8e",
+      "newHash": "e0ae6bc179c4425678d4b9488b4498e9bfe056440ec7baa122aa3af87882466e",
       "previousSnapshot": "/home/runner/work/canada-working-holiday-budget/canada-working-holiday-budget/research/snapshots/calgary-transit.previous.txt"
     }
   ],
