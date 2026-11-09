@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-02T07:40:40.489168+00:00",
+  "generatedAt": "2026-11-09T07:57:51.346040+00:00",
   "checked": [
     "ircc-iec",
     "cra-income-tax",
@@ -25,7 +25,7 @@
       "name": "Government of Alberta \u2014 Minimum wage",
       "criticality": "critical",
       "oldHash": "755cf3b83d06088e2df78692bb2774fd2eb9c190991562a4bb667ea5d9bec46c",
-      "newHash": "72fc1ce464450db42d99aa60d98c0a0948d684ac2778001705954e034c728e74",
+      "newHash": "2e1f4db422f9995b26a6ab83fa3ef80f17f765c36a977daa2587ee3c8fee3fb7",
       "previousSnapshot": "/home/runner/work/canada-working-holiday-budget/canada-working-holiday-budget/research/snapshots/ab-wage.previous.txt"
     },
     {
@@ -33,7 +33,7 @@
       "name": "Bank of Canada \u2014 Exchange rates",
       "criticality": "high",
       "oldHash": "c710e2b181cc5e3685f446e92c429a7e8cce1a3b22e28bb93b537d7f2f36d26a",
-      "newHash": "e29e31b1bdac275e46b097d5f60bb3e26bca9bfc476cb39dcd4d2490a2b7e8f5",
+      "newHash": "d3ece68eaf010013b80638f106693abc8ee249ed869f502f26d6069963ffba5e",
       "previousSnapshot": "/home/runner/work/canada-working-holiday-budget/canada-working-holiday-budget/research/snapshots/bank-canada-fx.previous.txt"
     },
     {
