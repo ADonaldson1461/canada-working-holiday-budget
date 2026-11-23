@@ -1,15 +1,15 @@
 {
   "version": "6.9",
-  "generatedAt": "2026-11-16T07:58:21.963224+00:00",
+  "generatedAt": "2026-11-23T09:03:11.103274+00:00",
   "summary": {
     "sources": 11,
-    "healthy": 3,
+    "healthy": 4,
     "attention": 3,
-    "changes": 5,
-    "pendingReviews": 32,
-    "latestProposalCount": 5
+    "changes": 4,
+    "pendingReviews": 35,
+    "latestProposalCount": 4
   },
-  "lastRun": "2026-11-16T07:58:21.709802+00:00",
+  "lastRun": "2026-11-23T09:03:10.885458+00:00",
   "sources": [
     {
       "id": "ircc-iec",
@@ -44,7 +44,7 @@
       "criticality": "critical",
       "cadence": "monthly",
       "url": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/wages",
-      "status": "attention",
+      "status": "healthy",
       "use": "BC minimum wage and effective dates"
     },
     {
@@ -89,7 +89,7 @@
       "criticality": "medium",
       "cadence": "monthly",
       "url": "https://www.translink.ca/transit-fares/pricing-and-fare-zones",
-      "status": "change",
+      "status": "attention",
       "use": "Vancouver transit planning"
     },
     {
@@ -777,7 +777,7 @@
       "name": "Government of Alberta \u2014 Minimum wage",
       "criticality": "critical",
       "oldHash": "755cf3b83d06088e2df78692bb2774fd2eb9c190991562a4bb667ea5d9bec46c",
-      "newHash": "63f510f2c85815dac8a6efa83a8c0001949732c936a2d9dd9240116093b0b4c1",
+      "newHash": "7cdb16dd5ad411ee58a0d052723d70af2ceb13e53f44c22302d3e5f7f94da44b",
       "previousSnapshot": "/home/runner/work/canada-working-holiday-budget/canada-working-holiday-budget/research/snapshots/ab-wage.previous.txt"
     },
     {
@@ -785,23 +785,15 @@
       "name": "Bank of Canada \u2014 Exchange rates",
       "criticality": "high",
       "oldHash": "c710e2b181cc5e3685f446e92c429a7e8cce1a3b22e28bb93b537d7f2f36d26a",
-      "newHash": "e568b51b328c5235fbb8eb36313eded960054889ea24f7ec89fa8a2bbbb8af01",
+      "newHash": "ff4dd2db60785977ef59e096daa0e320b832018c37449e36524a3963e3ba81f9",
       "previousSnapshot": "/home/runner/work/canada-working-holiday-budget/canada-working-holiday-budget/research/snapshots/bank-canada-fx.previous.txt"
-    },
-    {
-      "source": "translink",
-      "name": "TransLink \u2014 Fares",
-      "criticality": "medium",
-      "oldHash": "aa58a3e847175846aa313398ba459830c9d777c7b4346e05f767e1feee711266",
-      "newHash": "6106035916be9b8ea9e1d7ead46ecbe8ece4f9052f3fc6a529430de934be0f17",
-      "previousSnapshot": "/home/runner/work/canada-working-holiday-budget/canada-working-holiday-budget/research/snapshots/translink.previous.txt"
     },
     {
       "source": "calgary-transit",
       "name": "Calgary Transit \u2014 Fares",
       "criticality": "medium",
       "oldHash": "557116b8c82818b2478f57a303009bb5c7e70b2c7e48e684ea1ceb352d251d63",
-      "newHash": "f56f8d4c93971f56d9a596f40bc89798c89f690499ed0967897ea216be28e098",
+      "newHash": "04a9667dee9ad08624db6a11f0b498f56164a86cbb784981d8a8500a4f56725a",
       "previousSnapshot": "/home/runner/work/canada-working-holiday-budget/canada-working-holiday-budget/research/snapshots/calgary-transit.previous.txt"
     }
   ],
