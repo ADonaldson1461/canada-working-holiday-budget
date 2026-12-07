@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-11-30T09:51:24.697478+00:00",
+  "generatedAt": "2026-12-07T09:49:17.284925+00:00",
   "checked": [
     "ircc-iec",
     "cra-income-tax",
     "cra-payroll",
-    "bc-wage",
     "ab-wage",
     "bank-canada-fx",
     "translink",
@@ -17,7 +16,7 @@
       "name": "IRCC \u2014 International Experience Canada",
       "criticality": "critical",
       "oldHash": "e1569611b6f850e35bfb130ea22833dbda00cd220188be2d37d7ee9358b73d58",
-      "newHash": "2dbec9b4197a59c2e8e45d920f0dfffb2eb224b235fa7c4e65c1e4763169a342",
+      "newHash": "4ccd47613523ffba05a93a26b10a8aa836d100d894623675c00b59b13e2608cb",
       "previousSnapshot": "/home/runner/work/canada-working-holiday-budget/canada-working-holiday-budget/research/snapshots/ircc-iec.previous.txt"
     },
     {
@@ -25,7 +24,7 @@
       "name": "Government of Alberta \u2014 Minimum wage",
       "criticality": "critical",
       "oldHash": "755cf3b83d06088e2df78692bb2774fd2eb9c190991562a4bb667ea5d9bec46c",
-      "newHash": "4f57fb181ca7dcbfb1a75d8c74f3e79c6dc3e1fb4a7ff42b4bb8179747a9237c",
+      "newHash": "c3e4c37e98ccf57f38bfa1966a2e9730b18bdd41b274309e0f94bbd2b6ebbb47",
       "previousSnapshot": "/home/runner/work/canada-working-holiday-budget/canada-working-holiday-budget/research/snapshots/ab-wage.previous.txt"
     },
     {
@@ -33,7 +32,7 @@
       "name": "Bank of Canada \u2014 Exchange rates",
       "criticality": "high",
       "oldHash": "c710e2b181cc5e3685f446e92c429a7e8cce1a3b22e28bb93b537d7f2f36d26a",
-      "newHash": "7af36f37ab652f19ea39de33416d2a6bce0b952eee7b28f417a3ed059899d294",
+      "newHash": "5c957a0e18811223f3019f8d023008996c075c0a01c063c481f4166426757e8e",
       "previousSnapshot": "/home/runner/work/canada-working-holiday-budget/canada-working-holiday-budget/research/snapshots/bank-canada-fx.previous.txt"
     },
     {
@@ -54,6 +53,10 @@
     }
   ],
   "failures": [
+    {
+      "source": "bc-wage",
+      "error": "Remote end closed connection without response"
+    },
     {
       "source": "on-wage",
       "error": "HTTP Error 404: Not Found"
